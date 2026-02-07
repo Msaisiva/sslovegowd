@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Week Funny Album</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(45deg,#ff6b81,#ff9ff3,#f368e0);
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:20px;
+    color:white;
+    font-size:28px;
+    font-weight:700;
+    animation:fadeIn 2s ease-in-out;
+}
+
+/* HEART ANIMATION */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:20px;
+    color:red;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);opacity:1;}
+    100%{transform:translateY(-800px);opacity:0;}
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.4s;
+    position:relative;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+    text-align:center;
+}
+
+.card-content h3{
+    color:#ff4757;
+}
+
+.card-content p{
+    font-size:14px;
+    margin:10px 0;
+}
+
+button{
+    padding:8px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+}
+
+.yes{
+    background:#2ed573;
+    color:white;
+}
+
+.no{
+    background:#ff4757;
+    color:white;
+    position:relative;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* POPUP */
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+    text-align:center;
+}
+
+.popup.active{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+/* EXTRA INFO SECTION */
+.extra{
+    background:white;
+    margin:40px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+.extra h2{
+    color:#ff4757;
+    margin-bottom:10px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>💖S💖S GOWD Valentine’s Week Album 💖</header>
+
+<div class="container">
+
+<!-- ROSE DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>🌹 Rose Day</h3>
+<p>Will you accept my rose or use it to hit me? 😅</p>
+<button class="yes" onclick="showPopup('You accepted the Rose 🌹❤️')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- PROPOSE DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>💍 Propose Day</h3>
+<p>Will you say YES or think 10 years? 😂</p>
+<button class="yes" onclick="showPopup('Proposal Accepted 💍❤️')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- CHOCOLATE DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>🍫 Chocolate Day</h3>
+<p>Share chocolate or eat secretly? 😜</p>
+<button class="yes" onclick="showPopup('Sweet Like Chocolate 🍫💕')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- TEDDY DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>🧸 Teddy Day</h3>
+<p>Will you hug teddy or hug me? 🤭</p>
+<button class="yes" onclick="showPopup('Virtual Hug 🤗💖')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- PROMISE DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>🤞 Promise Day</h3>
+<p>Promise to reply fast or 2 days later? 😆</p>
+<button class="yes" onclick="showPopup('Promise Locked 🤞❤️')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- HUG DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>🤗 Hug Day</h3>
+<p>Free hug or paid hug? 😂</p>
+<button class="yes" onclick="showPopup('Warm Hug 🤗💕')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- KISS DAY -->
+<div class="card">
+<img src="photo_3_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>😘 Kiss Day</h3>
+<p>Flying kiss or real one? 😳</p>
+<button class="yes" onclick="showPopup('Blushing 😘❤️')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+<!-- VALENTINE DAY -->
+<div class="card">
+<img src="photo_2_2026-02-07_21-21-28.jpg" alt="">
+<div class="card-content">
+<h3>❤️ Valentine’s Day</h3>
+<p>Be my Valentine or best friend forever? 😍</p>
+<button class="yes" onclick="showPopup('Forever Valentine 💖🔥')">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+</div>
+
+</div>
+
+<!-- EXTRA INFO -->
+<div class="extra">
+<h2>About Valentine’s Week</h2>
+<p>
+Valentine’s Week is celebrated from February 7 to 14.
+Each day expresses love in a different way — from Rose Day to Valentine’s Day.
+This funny album is created using HTML, CSS animations, transitions, and JavaScript interactivity.
+</p>
+</div>
+
+<div class="popup" id="popup">
+<p id="popupText"></p>
+<button onclick="closePopup()">Close</button>
+</div>
+
+<script>
+
+/* MOVE NO BUTTON */
+function moveButton(btn){
+    btn.style.position="absolute";
+    btn.style.top=Math.random()*200+"px";
+    btn.style.left=Math.random()*200+"px";
+}
+
+/* POPUP */
+function showPopup(msg){
+    document.getElementById("popupText").innerText=msg;
+    document.getElementById("popup").classList.add("active");
+}
+
+function closePopup(){
+    document.getElementById("popup").classList.remove("active");
+}
+
+/* HEARTS ANIMATION */
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=Math.random()*20+10+"px";
+    heart.style.animationDuration=Math.random()*3+3+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
